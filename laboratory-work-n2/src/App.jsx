@@ -3,7 +3,6 @@ import Header from './components/Header';
 import TaskForm from './components/TaskForm';
 import TaskList from './components/TaskList';
 import TaskStats from './components/TaskStats';
-import './index.css';
 
 const STORAGE_KEY = 'taskflow_tasks';
 const FILTERS = ['all', 'active', 'completed'];
