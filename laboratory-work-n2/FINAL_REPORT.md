@@ -1,6 +1,9 @@
 # Final Report — Laboratory Work N2
 
 **Project:** TaskFlow  
+**Student:** Farrukh Sulkhanov  
+**Student ID:** ST79251  
+**Group:** 4301-2BDA  
 **Course:** Web Application Development Tools  
 **Date:** 2026-12-12
 
@@ -97,7 +100,7 @@ All screenshots captured by Puppeteer from the live Vite dev server (`http://loc
 
 ## 7. GitHub Submission
 
-- **Repository:** https://github.com/pirrencode/tsi_workshop_php_2911
+- **Repository:** https://github.com/Sulkhanov/tsi_workshop_php_2911
 - **Directory:** `laboratory-work-n2/`
 - **Branch:** main
 - See commit history for push confirmation.
