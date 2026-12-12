@@ -4,8 +4,9 @@
 **Laboratory Work:** N2  
 **Variant:** 10 — React ToDo Application  
 **University:** Transport and Telecommunication Institute (TSI)  
-**Student:** [Student Name]  
-**Student ID:** [Student ID]  
+**Student:** Farrukh Sulkhanov  
+**Student ID:** ST79251  
+**Group:** 4301-2BDA  
 **Academic Year:** 2025/2026
 
 ---
@@ -90,7 +91,7 @@ Requires **Node.js 18+** and **npm 9+**.
 
 ```bash
 # Clone the repository
-git clone https://github.com/pirrencode/tsi_workshop_php_2911
+git clone https://github.com/Sulkhanov/tsi_workshop_php_2911
 cd tsi_workshop_php_2911/laboratory-work-n2
 
 # Install dependencies
@@ -152,4 +153,4 @@ Screenshots of the running application are located in the `screenshots/` directo
 
 ## GitHub Repository
 
-[https://github.com/pirrencode/tsi_workshop_php_2911](https://github.com/pirrencode/tsi_workshop_php_2911)
+[https://github.com/Sulkhanov/tsi_workshop_php_2911](https://github.com/Sulkhanov/tsi_workshop_php_2911)
